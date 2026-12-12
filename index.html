@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nasi Pecel Peyek &amp; Susu Kedelai Segar | Abu Ibrohim</title>
+  <meta name="description" content="Pesan Nasi Pecel Peyek kriuk dengan sambal kacang kencur & daun jeruk segar (Rp 8.000) serta Susu Kedelai lembut tidak langu mulai Rp 2.000. Buka jam 06.00 - 09.00 (sehabisnya), seberang Warung Makan Edos." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            pecel: {
+              green: '#15803d',
+              dark: '#14532d',
+              light: '#f0fdf4',
+              yellow: '#eab308',
+              amber: '#fef08a',
+              tosca: '#0d9488',
+              toscaLight: '#ccfbf1'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-pecel-dark text-white text-xs sm:text-sm py-2 px-4 text-center font-medium">
+    Buka Tiap Pagi <span class="text-pecel-amber font-bold">06.00 – 09.00 (Sehabisnya)</span> • Seberang Warung Makan Edos • Bisa Antar Area Perum Gaperi
+  </div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-pecel-green to-pecel-tosca flex items-center justify-center text-white font-extrabold text-lg shadow-sm">
+          NP
+        </div>
+        <div>
+          <span class="block font-extrabold text-slate-900 leading-tight text-base sm:text-lg">Nasi Pecel Peyek</span>
+          <span class="block text-[11px] font-semibold text-pecel-tosca">06.00 – 09.00 (Sehabisnya) • Abu Ibrohim</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600">
+        <a href="#keunggulan" class="hover:text-pecel-green transition">Keunggulan</a>
+        <a href="#menu-kalkulator" class="hover:text-pecel-green transition">Menu &amp; Hitung Harga</a>
+        <a href="#lokasi-maps" class="hover:text-pecel-green transition">Lokasi &amp; Maps</a>
+        <a href="#faq" class="hover:text-pecel-green transition">FAQ</a>
+      </nav>
+
+      <a href="https://wa.me/62895411096132?text=Halo%20Abu%20Ibrohim%2C%20saya%20mau%20pesan%20Nasi%20Pecel%20Peyek%20%26%20Susu%20Kedelai." target="_blank" rel="noopener" class="bg-pecel-green hover:bg-pecel-dark text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition">
+        Pesan Nasi Pecel Sekarang
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-pecel-light via-white to-teal-50 border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 py-12 sm:py-16 grid md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-7 space-y-5">
+        <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-pecel-toscaLight text-pecel-tosca text-xs font-bold">
+          <span class="w-2 h-2 rounded-full bg-pecel-tosca"></span>
+          Pagi 06.00 – 09.00 (Sehabisnya) • Seberang Warung Makan Edos
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-slate-900 leading-tight">
+          Peyek Kriuk, Sambal Kacang Kencur Segar &amp; <span class="text-pecel-green">Susu Kedelai Lembut Tanpa Langu</span>
+        </h1>
+
+        <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+          Sajian sarapan segar tiap pagi mulai <strong>jam 06.00 – 09.00 (sehabisnya)</strong> di <strong>seberang Warung Makan Edos</strong>. Sayuran rebus segar, sambal kacang kencur dan daun jeruk, peyek tipis renyah, serta susu kedelai murni saringan bersih.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <a href="https://wa.me/62895411096132?text=Halo%20Abu%20Ibrohim%2C%20saya%20mau%20pesan%20Nasi%20Pecel%20Peyek%20sekarang." target="_blank" rel="noopener" class="w-full sm:w-auto text-center bg-pecel-green hover:bg-pecel-dark text-white font-bold px-6 py-3.5 rounded-xl shadow-md shadow-green-700/20 transition text-base">
+            Pesan Nasi Pecel Sekarang
+          </a>
+          <a href="#menu-kalkulator" class="w-full sm:w-auto text-center bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 font-bold px-5 py-3.5 rounded-xl transition text-sm sm:text-base">
+            Hitung Estimasi &amp; Kirim WA
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 pt-3 border-t border-slate-200/80 text-center sm:text-left">
+          <div>
+            <div class="font-extrabold text-pecel-green text-lg sm:text-xl">Rp 8.000</div>
+            <div class="text-xs text-slate-500 font-medium">Nasi Pecel Peyek</div>
+          </div>
+          <div>
+            <div class="font-extrabold text-pecel-tosca text-lg sm:text-xl">Rp 2.000</div>
+            <div class="text-xs text-slate-500 font-medium">Susu Kedelai Bungkus</div>
+          </div>
+          <div>
+            <div class="font-extrabold text-amber-600 text-lg sm:text-xl">Rp 10.000</div>
+            <div class="text-xs text-slate-500 font-medium">Susu Kedelai Literan</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual Ilustrasi Kartu Menu -->
+      <div class="md:col-span-5">
+        <div class="bg-white rounded-2xl p-6 shadow-xl border border-slate-200/90 relative">
+          <div class="absolute -top-3 right-4 bg-pecel-yellow text-slate-900 text-xs font-extrabold px-3 py-1 rounded-full shadow">
+            06.00 – 09.00 (SEHABISNYA)
+          </div>
+
+          <div class="rounded-xl bg-gradient-to-br from-green-50 via-amber-50 to-teal-50 p-5 border border-green-100 mb-4 flex flex-col items-center text-center">
+            <svg class="w-28 h-28 mb-2" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="60" cy="60" r="54" fill="#DCFCE7"/>
+              <ellipse cx="60" cy="78" rx="40" ry="16" fill="#15803D"/>
+              <ellipse cx="60" cy="74" rx="34" ry="12" fill="#FEF9C3"/>
+              <circle cx="52" cy="71" r="10" fill="#B45309"/>
+              <circle cx="66" cy="72" r="8" fill="#16A34A"/>
+              <path d="M72 44C82 40 92 48 88 58C84 66 70 64 68 55C66 49 68 46 72 44Z" fill="#FACC15" stroke="#CA8A04" stroke-width="2"/>
+              <rect x="26" y="34" width="22" height="34" rx="5" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+              <rect x="29" y="42" width="16" height="22" rx="2" fill="#CCFBF1"/>
+              <path d="M37 26L41 34" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <span class="font-extrabold text-slate-900 text-base">Seberang Warung Makan Edos</span>
+            <span class="text-xs text-slate-600 mt-1">Peyek Tipis Kriuk • Sambal Kencur Daun Jeruk • Susu Kedelai Murni</span>
+          </div>
+
+          <div class="bg-teal-50 border border-teal-200 rounded-xl p-3.5 text-xs text-teal-900 space-y-1">
+            <div class="font-bold flex items-center gap-1.5">
+              <span>🚚</span> Ketentuan Layanan Antar (Perum Gaperi)
+            </div>
+            <p class="leading-relaxed">
+              Mau diantar? Bisa! Khusus area <strong>Perum Gaperi</strong> dengan minimal order <strong>5 bungkus Nasi Pecel Peyek</strong> dan <strong>3 liter Susu Kedelai</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Keunggulan (USP) Section -->
+  <section id="keunggulan" class="max-w-5xl mx-auto px-4 py-12 sm:py-16">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-xs font-extrabold uppercase tracking-wider text-pecel-tosca">Keunggulan Racikan Pagi</span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Segar Dibuat Rutin Setiap Hari</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:border-pecel-green/50 transition">
+        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl font-bold mb-4">
+          🥗
+        </div>
+        <h3 class="text-lg font-extrabold text-slate-900 mb-2">
+          Peyek Renyah &amp; Sambal Kacang Racikan Segar
+        </h3>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+          Peyek tipis gurih yang tetap kriuk dipadukan dengan sambal kacang kental beraroma kencur dan daun jeruk segar, disajikan dengan sayuran rebus yang diolah tiap pagi.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:border-pecel-tosca/50 transition">
+        <div class="w-12 h-12 rounded-xl bg-teal-100 text-pecel-tosca flex items-center justify-center text-2xl font-bold mb-4">
+          🥛
+        </div>
+        <h3 class="text-lg font-extrabold text-slate-900 mb-2">
+          Segar Dibuat Rutin, Rasa Lembut &amp; Tidak Langu
+        </h3>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+          Diolah dari biji kedelai pilihan dengan proses penyaringan bersih sehingga menghasilkan tekstur lembut, rasa gurih alami, dan minim aroma langu. Tersedia hangat, dingin, maupun kemasan literan.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Katalog Menu & Kalkulator Estimasi Harga -->
+  <section id="menu-kalkulator" class="bg-white border-y border-slate-200 py-12 sm:py-16">
+    <div class="max-w-5xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-pecel-green">Katalog Menu &amp; Cek Estimasi Harga</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Pilih Menu &amp; Hitung Total Pesanan</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-2">
+          Atur jumlah porsi di bawah ini. Total harga dan format pesan WhatsApp otomatis langsung tersusun rapi.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Daftar Item Menu -->
+        <div class="lg:col-span-7 space-y-4">
+          <!-- Item 1: Nasi Pecel Peyek -->
+          <div class="rounded-2xl border border-slate-200 p-5 bg-slate-50/70 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="space-y-1">
+              <div class="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-md bg-green-100 text-pecel-green">
+                Menu Utama • Best Seller
+              </div>
+              <h3 class="font-extrabold text-slate-900 text-lg">Nasi Pecel Peyek</h3>
+              <p class="text-xs sm:text-sm text-slate-600">
+                Nasi hangat, sayuran rebus segar pagi hari, siraman sambal kacang kencur daun jeruk, plus peyek tipis kriuk.
+              </p>
+              <div class="font-extrabold text-pecel-green text-base pt-1">Rp 8.000 <span class="text-xs font-normal text-slate-500">/ bungkus</span></div>
+            </div>
+            <div class="flex items-center gap-2 self-end sm:self-center">
+              <button type="button" onclick="ubahQty('pecel', -1)" class="w-9 h-9 rounded-lg bg-white border border-slate-300 font-bold text-slate-700 hover:bg-slate-100">-</button>
+              <input id="qty-pecel" type="number" min="0" value="1" oninput="hitungTotal()" class="w-14 text-center font-extrabold text-slate-900 bg-white border border-slate-300 rounded-lg py-1.5" />
+              <button type="button" onclick="ubahQty('pecel', 1)" class="w-9 h-9 rounded-lg bg-pecel-green text-white font-bold hover:bg-pecel-dark">+</button>
+            </div>
+          </div>
+
+          <!-- Item 2: Susu Kedelai Bungkus -->
+          <div class="rounded-2xl border border-slate-200 p-5 bg-slate-50/70 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="space-y-1">
+              <div class="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-md bg-teal-100 text-pecel-tosca">
+                Minuman Segar • Hangat / Dingin
+              </div>
+              <h3 class="font-extrabold text-slate-900 text-lg">Susu Kedelai (Hangat / Dingin)</h3>
+              <p class="text-xs sm:text-sm text-slate-600">
+                Sari kedelai murni saringan bersih, lembut di tenggorokan dan tidak langu.
+              </p>
+              <div class="pt-1 flex flex-wrap items-center gap-3">
+                <span class="font-extrabold text-pecel-tosca text-base">Rp 2.000 <span class="text-xs font-normal text-slate-500">/ bungkus</span></span>
+                <select id="varian-susu" onchange="hitungTotal()" class="text-xs font-semibold bg-white border border-slate-300 rounded-lg px-2.5 py-1 text-slate-700">
+                  <option value="Dingin">Varian: Dingin</option>
+                  <option value="Hangat">Varian: Hangat</option>
+                  <option value="Campur (Hangat & Dingin)">Varian: Campur</option>
+                </select>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 self-end sm:self-center">
+              <button type="button" onclick="ubahQty('susuBungkus', -1)" class="w-9 h-9 rounded-lg bg-white border border-slate-300 font-bold text-slate-700 hover:bg-slate-100">-</button>
+              <input id="qty-susuBungkus" type="number" min="0" value="0" oninput="hitungTotal()" class="w-14 text-center font-extrabold text-slate-900 bg-white border border-slate-300 rounded-lg py-1.5" />
+              <button type="button" onclick="ubahQty('susuBungkus', 1)" class="w-9 h-9 rounded-lg bg-pecel-tosca text-white font-bold hover:opacity-90">+</button>
+            </div>
+          </div>
+
+          <!-- Item 3: Susu Kedelai Literan -->
+          <div class="rounded-2xl border border-slate-200 p-5 bg-slate-50/70 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="space-y-1">
+              <div class="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-md bg-amber-100 text-amber-800">
+                Paket Keluarga / Stok Kulkas
+              </div>
+              <h3 class="font-extrabold text-slate-900 text-lg">Susu Kedelai Literan</h3>
+              <p class="text-xs sm:text-sm text-slate-600">
+                Kemasan 1 liter lebih hemat untuk dinikmati bersama keluarga di rumah.
+              </p>
+              <div class="font-extrabold text-amber-600 text-base pt-1">Rp 10.000 <span class="text-xs font-normal text-slate-500">/ liter</span></div>
+            </div>
+            <div class="flex items-center gap-2 self-end sm:self-center">
+              <button type="button" onclick="ubahQty('susuLiter', -1)" class="w-9 h-9 rounded-lg bg-white border border-slate-300 font-bold text-slate-700 hover:bg-slate-100">-</button>
+              <input id="qty-susuLiter" type="number" min="0" value="0" oninput="hitungTotal()" class="w-14 text-center font-extrabold text-slate-900 bg-white border border-slate-300 rounded-lg py-1.5" />
+              <button type="button" onclick="ubahQty('susuLiter', 1)" class="w-9 h-9 rounded-lg bg-amber-500 text-slate-900 font-bold hover:bg-amber-400">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ringkasan Estimasi & Form Kirim WA -->
+        <div class="lg:col-span-5 bg-slate-900 text-white rounded-2xl p-6 shadow-xl sticky top-24">
+          <h3 class="text-lg font-extrabold text-white mb-4 flex items-center justify-between">
+            <span>Ringkasan Estimasi Harga</span>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-pecel-tosca/20 text-teal-300">Otomatis</span>
+          </h3>
+
+          <div class="space-y-3 text-sm mb-4">
+            <div>
+              <label for="namaPemesan" class="block text-xs font-semibold text-slate-300 mb-1">Nama Pemesan</label>
+              <input id="namaPemesan" type="text" placeholder="Contoh: Ibu Siti / Pak Budi" oninput="hitungTotal()" class="w-full rounded-xl bg-slate-800 border border-slate-700 px-3.5 py-2 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-pecel-yellow" />
+            </div>
+
+            <div>
+              <label for="metodeAmbil" class="block text-xs font-semibold text-slate-300 mb-1">Metode Pengambilan / Pengantaran</label>
+              <select id="metodeAmbil" onchange="hitungTotal()" class="w-full rounded-xl bg-slate-800 border border-slate-700 px-3.5 py-2 text-sm text-white focus:outline-none focus:border-pecel-yellow">
+                <option value="Ambil di Lokasi (Seberang Warung Makan Edos)">Ambil di Lokasi (Seberang Warung Makan Edos)</option>
+                <option value="Antar Area Perum Gaperi">Antar Area Perum Gaperi (Min. 5 Pecel &amp; 3 Liter Susu)</option>
+              </select>
+            </div>
+
+            <div id="alamatWrap" class="hidden">
+              <label for="alamatGaperi" class="block text-xs font-semibold text-slate-300 mb-1">Blok / Nomor Rumah (Area Perum Gaperi)</label>
+              <input id="alamatGaperi" type="text" placeholder="Contoh: Perum Gaperi Blok ... No. ..." oninput="hitungTotal()" class="w-full rounded-xl bg-slate-800 border border-slate-700 px-3.5 py-2 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-pecel-yellow" />
+            </div>
+          </div>
+
+          <!-- Rincian Item Terpilih -->
+          <div id="rincianList" class="border-t border-slate-800 pt-3 pb-3 space-y-1.5 text-xs sm:text-sm text-slate-300"></div>
+
+          <!-- Peringatan Syarat Antar -->
+          <div id="peringatanAntar" class="hidden mb-3 rounded-xl bg-amber-500/15 border border-amber-400/40 p-3 text-xs text-amber-200 leading-relaxed"></div>
+
+          <!-- Total -->
+          <div class="border-t border-slate-800 pt-3 flex items-center justify-between mb-5">
+            <span class="text-sm text-slate-300 font-semibold">Estimasi Total</span>
+            <span id="totalHarga" class="text-2xl font-extrabold text-pecel-yellow">Rp 8.000</span>
+          </div>
+
+          <a id="btnWaOtomatis" href="https://wa.me/62895411096132?text=Halo%20Abu%20Ibrohim%2C%20saya%20mau%20pesan%20Nasi%20Pecel%20Peyek." target="_blank" rel="noopener" onclick="return handleKirimWhatsApp(event)" class="w-full bg-pecel-green hover:bg-green-600 text-white font-extrabold py-3.5 px-5 rounded-xl shadow-lg transition text-sm sm:text-base flex items-center justify-center gap-2">
+            <span>Pesan Nasi Pecel Sekarang</span>
+          </a>
+          <p class="text-[11px] text-slate-400 text-center mt-2.5">
+            Pesanan langsung diteruskan ke WhatsApp <strong>Abu Ibrohim (0895411096132)</strong>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lokasi & Titik Google Maps -->
+  <section id="lokasi-maps" class="max-w-5xl mx-auto px-4 py-12 sm:py-16">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-xs font-extrabold uppercase tracking-wider text-pecel-tosca">Jam Buka &amp; Titik Lokasi</span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Lokasi &amp; Google Maps</h2>
+      <p class="text-slate-600 text-sm sm:text-base mt-2">
+        Buka pagi <strong>jam 06.00 – 09.00 (sehabisnya)</strong> di <strong>seberang Warung Makan Edos</strong>.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-12 gap-6 items-stretch">
+      <div class="md:col-span-5 bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col justify-between space-y-5">
+        <div class="space-y-4 text-sm">
+          <div>
+            <div class="text-xs font-bold uppercase text-pecel-green mb-1">Patokan Lokasi</div>
+            <p class="font-extrabold text-slate-900 text-base">Seberang Warung Makan Edos</p>
+            <p class="text-slate-600 mt-1">Koordinat: <strong>-6.492829, 106.800963</strong> • Melayani pembelian langsung &amp; antar area <strong>Perum Gaperi</strong> (min. 5 bungkus Nasi Pecel Peyek dan 3 liter Susu Kedelai).</p>
+          </div>
+
+          <div class="border-t border-slate-100 pt-3">
+            <div class="text-xs font-bold uppercase text-pecel-tosca mb-1">Waktu Jualan</div>
+            <p class="font-extrabold text-slate-900 text-base">Pagi Jam 06.00 – 09.00 (Sehabisnya)</p>
+            <p class="text-slate-600 mt-0.5">Disarankan pesan lebih awal untuk menghindari kehabisan stok pagi.</p>
+          </div>
+
+          <div class="border-t border-slate-100 pt-3">
+            <div class="text-xs font-bold uppercase text-amber-600 mb-1">PIC / WhatsApp</div>
+            <p class="font-extrabold text-slate-900">Abu Ibrohim • 0895411096132</p>
+          </div>
+        </div>
+
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=-6.492829,106.800963"
+          target="_blank"
+          rel="noopener"
+          class="w-full text-center bg-pecel-tosca hover:opacity-95 text-white font-bold py-3 px-4 rounded-xl transition text-sm"
+        >
+          Buka Titik di Google Maps
+        </a>
+      </div>
+
+      <div class="md:col-span-7 bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm min-h-[300px]">
+        <iframe
+          title="Peta Lokasi Seberang Warung Makan Edos (-6.492829, 106.800963)"
+          src="https://www.google.com/maps?q=-6.492829,106.800963&z=17&output=embed"
+          class="w-full h-full min-h-[300px] border-0"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="bg-white border-t border-slate-200 py-12 sm:py-16">
+    <div class="max-w-3xl mx-auto px-4">
+      <div class="text-center mb-8">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-pecel-green">Tanya Jawab</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Pertanyaan yang Sering Diajukan (FAQ)</h2>
+      </div>
+
+      <div class="space-y-3">
+        <details class="group rounded-2xl border border-slate-200 bg-slate-50 p-4" open>
+          <summary class="font-bold text-slate-900 cursor-pointer flex items-center justify-between text-sm sm:text-base">
+            <span>Jam berapa jualannya dan di mana lokasinya?</span>
+            <span class="text-pecel-green font-extrabold">+</span>
+          </summary>
+          <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+            Jualan setiap pagi mulai <strong>jam 06.00 – 09.00 (sehabisnya)</strong>, berlokasi <strong>seberang Warung Makan Edos</strong>.
+          </p>
+        </details>
+
+        <details class="group rounded-2xl border border-slate-200 bg-slate-50 p-4">
+          <summary class="font-bold text-slate-900 cursor-pointer flex items-center justify-between text-sm sm:text-base">
+            <span>Apakah layanan antar tersedia untuk semua area?</span>
+            <span class="text-pecel-green font-extrabold">+</span>
+          </summary>
+          <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+            Mau diantar? Bisa! Khusus area <strong>Perum Gaperi</strong> dengan minimal order <strong>5 bungkus Nasi Pecel Peyek</strong> dan <strong>3 liter Susu Kedelai</strong>.
+          </p>
+        </details>
+
+        <details class="group rounded-2xl border border-slate-200 bg-slate-50 p-4">
+          <summary class="font-bold text-slate-900 cursor-pointer flex items-center justify-between text-sm sm:text-base">
+            <span>Apa keunggulan Nasi Pecel Peyek dan Susu Kedelainya?</span>
+            <span class="text-pecel-green font-extrabold">+</span>
+          </summary>
+          <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+            Peyek tipis renyah dipadukan sambal kacang kencur dan daun jeruk segar serta sayuran rebus yang diolah tiap pagi. Susu kedelainya dibuat rutin dari biji kedelai pilihan dengan penyaringan bersih sehingga lembut dan tidak langu, tersedia hangat, dingin, maupun literan.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-10 px-4 text-sm">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <div class="font-extrabold text-white text-base">Nasi Pecel Peyek — Abu Ibrohim</div>
+        <p class="text-xs text-slate-400 mt-1">
+          Buka Pagi Jam 06.00 – 09.00 (Sehabisnya) • Seberang Warung Makan Edos
+        </p>
+        <p class="text-xs text-teal-400 mt-0.5">
+          WhatsApp Pemesanan: <a href="https://wa.me/62895411096132" target="_blank" rel="noopener" class="underline hover:text-teal-300">0895411096132</a> • Antar Perum Gaperi (Min. 5 Pecel &amp; 3 Liter Susu)
+        </p>
+      </div>
+      <div class="text-xs text-slate-500">
+        Website UMKM oleh <span class="text-slate-300 font-semibold">Hakim Digima</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const WA_NUMBER = '62895411096132';
+    const HARGA = {
+      pecel: 8000,
+      susuBungkus: 2000,
+      susuLiter: 10000
+    };
+
+    function formatRupiah(angka) {
+      return 'Rp ' + angka.toLocaleString('id-ID');
+    }
+
+    function ubahQty(item, delta) {
+      const input = document.getElementById('qty-' + item);
+      const saatIni = Math.max(0, parseInt(input.value || '0', 10));
+      input.value = Math.max(0, saatIni + delta);
+      hitungTotal();
+    }
+
+    function susunPesanWhatsApp() {
+      const qtyPecel = Math.max(0, parseInt(document.getElementById('qty-pecel').value || '0', 10));
+      const qtySusuBungkus = Math.max(0, parseInt(document.getElementById('qty-susuBungkus').value || '0', 10));
+      const qtySusuLiter = Math.max(0, parseInt(document.getElementById('qty-susuLiter').value || '0', 10));
+      const varianSusu = document.getElementById('varian-susu').value;
+      const nama = document.getElementById('namaPemesan').value.trim() || '-';
+      const metode = document.getElementById('metodeAmbil').value;
+      const alamat = document.getElementById('alamatGaperi').value.trim();
+
+      const total = (qtyPecel * HARGA.pecel) + (qtySusuBungkus * HARGA.susuBungkus) + (qtySusuLiter * HARGA.susuLiter);
+
+      const barisMenu = [];
+      if (qtyPecel > 0) barisMenu.push(`• Nasi Pecel Peyek: ${qtyPecel} bungkus (${formatRupiah(qtyPecel * HARGA.pecel)})`);
+      if (qtySusuBungkus > 0) barisMenu.push(`• Susu Kedelai (${varianSusu}): ${qtySusuBungkus} bungkus (${formatRupiah(qtySusuBungkus * HARGA.susuBungkus)})`);
+      if (qtySusuLiter > 0) barisMenu.push(`• Susu Kedelai Literan: ${qtySusuLiter} liter (${formatRupiah(qtySusuLiter * HARGA.susuLiter)})`);
+
+      const teksPesan = [
+        'Halo Abu Ibrohim, saya mau pesan *Nasi Pecel Peyek & Susu Kedelai*:',
+        '',
+        `*Nama:* ${nama}`,
+        `*Metode:* ${metode}`,
+        metode === 'Antar Area Perum Gaperi' ? `*Alamat Gaperi:* ${alamat || '(akan diinfokan)'}` : '',
+        '',
+        '*Rincian Pesanan:*',
+        ...(barisMenu.length ? barisMenu : ['• (Belum memilih jumlah porsi)']),
+        '',
+        `*Estimasi Total:* ${formatRupiah(total)}`,
+        '',
+        'Lokasi jualan pagi 06.00 - 09.00 (sehabisnya) di seberang Warung Makan Edos. Mohon info ketersediaan stoknya ya. Terima kasih!'
+      ].filter(Boolean).join('\n');
+
+      return {
+        qtyPecel,
+        qtySusuBungkus,
+        qtySusuLiter,
+        metode,
+        total,
+        url: `https://wa.me/${WA_NUMBER}?text=` + encodeURIComponent(teksPesan)
+      };
+    }
+
+    function hitungTotal() {
+      const qtyPecel = Math.max(0, parseInt(document.getElementById('qty-pecel').value || '0', 10));
+      const qtySusuBungkus = Math.max(0, parseInt(document.getElementById('qty-susuBungkus').value || '0', 10));
+      const qtySusuLiter = Math.max(0, parseInt(document.getElementById('qty-susuLiter').value || '0', 10));
+      const varianSusu = document.getElementById('varian-susu').value;
+      const metode = document.getElementById('metodeAmbil').value;
+
+      const alamatWrap = document.getElementById('alamatWrap');
+      const peringatanAntar = document.getElementById('peringatanAntar');
+
+      if (metode === 'Antar Area Perum Gaperi') {
+        alamatWrap.classList.remove('hidden');
+        const kurangPecel = qtyPecel < 5;
+        const kurangLiter = qtySusuLiter < 3;
+        if (kurangPecel || kurangLiter) {
+          peringatanAntar.classList.remove('hidden');
+          peringatanAntar.innerHTML =
+            '<strong>Info Syarat Antar Perum Gaperi:</strong> Minimal order <strong>5 bungkus Nasi Pecel Peyek</strong> dan <strong>3 liter Susu Kedelai</strong>. ' +
+            'Saat ini: ' + qtyPecel + ' Nasi Pecel &amp; ' + qtySusuLiter + ' Liter Susu Kedelai.';
+        } else {
+          peringatanAntar.classList.add('hidden');
+        }
+      } else {
+        alamatWrap.classList.add('hidden');
+        peringatanAntar.classList.add('hidden');
+      }
+
+      const subPecel = qtyPecel * HARGA.pecel;
+      const subSusuBungkus = qtySusuBungkus * HARGA.susuBungkus;
+      const subSusuLiter = qtySusuLiter * HARGA.susuLiter;
+      const total = subPecel + subSusuBungkus + subSusuLiter;
+
+      const rincian = [];
+      if (qtyPecel > 0) {
+        rincian.push(`<div class="flex justify-between"><span>Nasi Pecel Peyek (${qtyPecel}x)</span><span class="font-semibold text-white">${formatRupiah(subPecel)}</span></div>`);
+      }
+      if (qtySusuBungkus > 0) {
+        rincian.push(`<div class="flex justify-between"><span>Susu Kedelai ${varianSusu} (${qtySusuBungkus}x)</span><span class="font-semibold text-white">${formatRupiah(subSusuBungkus)}</span></div>`);
+      }
+      if (qtySusuLiter > 0) {
+        rincian.push(`<div class="flex justify-between"><span>Susu Kedelai Literan (${qtySusuLiter}L)</span><span class="font-semibold text-white">${formatRupiah(subSusuLiter)}</span></div>`);
+      }
+
+      document.getElementById('rincianList').innerHTML = rincian.length
+        ? rincian.join('')
+        : '<div class="text-slate-400 italic">Belum ada menu dipilih.</div>';
+
+      document.getElementById('totalHarga').textContent = formatRupiah(total);
+
+      const pesanan = susunPesanWhatsApp();
+      const btnWa = document.getElementById('btnWaOtomatis');
+      if (btnWa) {
+        btnWa.href = pesanan.url;
+      }
+    }
+
+    function handleKirimWhatsApp(event) {
+      const pesanan = susunPesanWhatsApp();
+      if (pesanan.total === 0) {
+        if (event) event.preventDefault();
+        alert('Silakan pilih minimal 1 menu terlebih dahulu.');
+        return false;
+      }
+
+      if (pesanan.metode === 'Antar Area Perum Gaperi' && (pesanan.qtyPecel < 5 || pesanan.qtySusuLiter < 3)) {
+        const lanjut = confirm(
+          'Syarat antar area Perum Gaperi minimal 5 bungkus Nasi Pecel Peyek dan 3 liter Susu Kedelai. Tetap lanjutkan ke WhatsApp Abu Ibrohim?'
+        );
+        if (!lanjut) {
+          if (event) event.preventDefault();
+          return false;
+        }
+      }
+
+      if (event) {
+        event.preventDefault();
+      }
+      window.open(pesanan.url, '_blank', 'noopener');
+      return false;
+    }
+
+    hitungTotal();
+  </script>
+</body>
+</html>

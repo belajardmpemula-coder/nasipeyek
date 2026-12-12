@@ -36,7 +36,7 @@
 
   <!-- Top Announcement Bar -->
   <div class="bg-pecel-dark text-white text-xs sm:text-sm py-2 px-4 text-center font-medium">
-    Buka Tiap Pagi <span class="text-pecel-amber font-bold">06.00 – 09.00 (Sehabisnya)</span> • Seberang Warung Makan Edos • Bisa Antar Area Perum Gaperi
+    Buka Tiap Pagi <span class="text-pecel-amber font-bold">06.00 – 09.00 (Sehabisnya)</span> • Seberang Warung Makan Edos • Min. Order: 5 Nasi Pecel / 3 Liter Susu Kedelai
   </div>
 
   <!-- Navbar -->
@@ -132,10 +132,10 @@
 
           <div class="bg-teal-50 border border-teal-200 rounded-xl p-3.5 text-xs text-teal-900 space-y-1">
             <div class="font-bold flex items-center gap-1.5">
-              <span>🚚</span> Ketentuan Layanan Antar (Perum Gaperi)
+              <span>📦</span> Ketentuan Pemesanan &amp; Antar
             </div>
             <p class="leading-relaxed">
-              Mau diantar? Bisa! Khusus area <strong>Perum Gaperi</strong> dengan minimal order <strong>5 bungkus Nasi Pecel Peyek</strong> dan <strong>3 liter Susu Kedelai</strong>.
+              Minimal order: <strong>5 Nasi Pecel</strong> atau <strong>3 liter Susu Kedelai</strong>. Melayani area sekitar outlet &amp; <strong>Perum Gaperi</strong>.
             </p>
           </div>
         </div>
@@ -184,7 +184,7 @@
         <span class="text-xs font-extrabold uppercase tracking-wider text-pecel-green">Katalog Menu &amp; Cek Estimasi Harga</span>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Pilih Menu &amp; Hitung Total Pesanan</h2>
         <p class="text-slate-600 text-sm sm:text-base mt-2">
-          Atur jumlah porsi di bawah ini. Total harga dan format pesan WhatsApp otomatis langsung tersusun rapi.
+          Ketentuan minimal order: <strong>5 Nasi Pecel</strong> atau <strong>3 liter Susu Kedelai</strong>. Total harga dan format pesan WhatsApp otomatis langsung tersusun rapi.
         </p>
       </div>
 
@@ -205,7 +205,7 @@
             </div>
             <div class="flex items-center gap-2 self-end sm:self-center">
               <button type="button" onclick="ubahQty('pecel', -1)" class="w-9 h-9 rounded-lg bg-white border border-slate-300 font-bold text-slate-700 hover:bg-slate-100">-</button>
-              <input id="qty-pecel" type="number" min="0" value="1" oninput="hitungTotal()" class="w-14 text-center font-extrabold text-slate-900 bg-white border border-slate-300 rounded-lg py-1.5" />
+              <input id="qty-pecel" type="number" min="0" value="5" oninput="hitungTotal()" class="w-14 text-center font-extrabold text-slate-900 bg-white border border-slate-300 rounded-lg py-1.5" />
               <button type="button" onclick="ubahQty('pecel', 1)" class="w-9 h-9 rounded-lg bg-pecel-green text-white font-bold hover:bg-pecel-dark">+</button>
             </div>
           </div>
@@ -273,7 +273,7 @@
               <label for="metodeAmbil" class="block text-xs font-semibold text-slate-300 mb-1">Metode Pengambilan / Pengantaran</label>
               <select id="metodeAmbil" onchange="hitungTotal()" class="w-full rounded-xl bg-slate-800 border border-slate-700 px-3.5 py-2 text-sm text-white focus:outline-none focus:border-pecel-yellow">
                 <option value="Ambil di Lokasi (Seberang Warung Makan Edos)">Ambil di Lokasi (Seberang Warung Makan Edos)</option>
-                <option value="Antar Area Perum Gaperi">Antar Area Perum Gaperi (Min. 5 Pecel &amp; 3 Liter Susu)</option>
+                <option value="Antar Area Perum Gaperi">Antar Area Perum Gaperi</option>
               </select>
             </div>
 
@@ -286,20 +286,20 @@
           <!-- Rincian Item Terpilih -->
           <div id="rincianList" class="border-t border-slate-800 pt-3 pb-3 space-y-1.5 text-xs sm:text-sm text-slate-300"></div>
 
-          <!-- Peringatan Syarat Antar -->
-          <div id="peringatanAntar" class="hidden mb-3 rounded-xl bg-amber-500/15 border border-amber-400/40 p-3 text-xs text-amber-200 leading-relaxed"></div>
+          <!-- Info Minimal Order -->
+          <div id="peringatanMinimal" class="hidden mb-3 rounded-xl bg-amber-500/15 border border-amber-400/40 p-3 text-xs text-amber-200 leading-relaxed"></div>
 
           <!-- Total -->
           <div class="border-t border-slate-800 pt-3 flex items-center justify-between mb-5">
             <span class="text-sm text-slate-300 font-semibold">Estimasi Total</span>
-            <span id="totalHarga" class="text-2xl font-extrabold text-pecel-yellow">Rp 8.000</span>
+            <span id="totalHarga" class="text-2xl font-extrabold text-pecel-yellow">Rp 40.000</span>
           </div>
 
           <a id="btnWaOtomatis" href="https://wa.me/62895411096132?text=Halo%20Abu%20Ibrohim%2C%20saya%20mau%20pesan%20Nasi%20Pecel%20Peyek." target="_blank" rel="noopener" onclick="return handleKirimWhatsApp(event)" class="w-full bg-pecel-green hover:bg-green-600 text-white font-extrabold py-3.5 px-5 rounded-xl shadow-lg transition text-sm sm:text-base flex items-center justify-center gap-2">
             <span>Pesan Nasi Pecel Sekarang</span>
           </a>
           <p class="text-[11px] text-slate-400 text-center mt-2.5">
-            Pesanan langsung diteruskan ke WhatsApp <strong>Abu Ibrohim (0895411096132)</strong>
+            Min. order: <strong>5 Nasi Pecel</strong> atau <strong>3 liter Susu Kedelai</strong> • WA <strong>Abu Ibrohim (0895411096132)</strong>
           </p>
         </div>
       </div>
@@ -322,7 +322,7 @@
           <div>
             <div class="text-xs font-bold uppercase text-pecel-green mb-1">Patokan Lokasi</div>
             <p class="font-extrabold text-slate-900 text-base">Seberang Warung Makan Edos</p>
-            <p class="text-slate-600 mt-1">Koordinat: <strong>-6.492829, 106.800963</strong> • Melayani pembelian langsung &amp; antar area <strong>Perum Gaperi</strong> (min. 5 bungkus Nasi Pecel Peyek dan 3 liter Susu Kedelai).</p>
+            <p class="text-slate-600 mt-1">Koordinat: <strong>-6.492829, 106.800963</strong> • Minimal order: <strong>5 Nasi Pecel</strong> atau <strong>3 liter Susu Kedelai</strong> (area sekitar outlet &amp; <strong>Perum Gaperi</strong>).</p>
           </div>
 
           <div class="border-t border-slate-100 pt-3">
@@ -380,11 +380,11 @@
 
         <details class="group rounded-2xl border border-slate-200 bg-slate-50 p-4">
           <summary class="font-bold text-slate-900 cursor-pointer flex items-center justify-between text-sm sm:text-base">
-            <span>Apakah layanan antar tersedia untuk semua area?</span>
+            <span>Berapa ketentuan minimal ordernya?</span>
             <span class="text-pecel-green font-extrabold">+</span>
           </summary>
           <p class="text-slate-600 text-sm mt-2 leading-relaxed">
-            Mau diantar? Bisa! Khusus area <strong>Perum Gaperi</strong> dengan minimal order <strong>5 bungkus Nasi Pecel Peyek</strong> dan <strong>3 liter Susu Kedelai</strong>.
+            Ketentuan minimal order adalah <strong>5 Nasi Pecel</strong> atau <strong>3 liter Susu Kedelai</strong>.
           </p>
         </details>
 
@@ -410,7 +410,7 @@
           Buka Pagi Jam 06.00 – 09.00 (Sehabisnya) • Seberang Warung Makan Edos
         </p>
         <p class="text-xs text-teal-400 mt-0.5">
-          WhatsApp Pemesanan: <a href="https://wa.me/62895411096132" target="_blank" rel="noopener" class="underline hover:text-teal-300">0895411096132</a> • Antar Perum Gaperi (Min. 5 Pecel &amp; 3 Liter Susu)
+          WhatsApp Pemesanan: <a href="https://wa.me/62895411096132" target="_blank" rel="noopener" class="underline hover:text-teal-300">0895411096132</a> • Min. Order: 5 Nasi Pecel / 3 Liter Susu Kedelai
         </p>
       </div>
       <div class="text-xs text-slate-400">
@@ -421,6 +421,8 @@
 
   <script>
     const WA_NUMBER = '62895411096132';
+    const MIN_PECEL = 5;
+    const MIN_SUSU_LITER = 3;
     const HARGA = {
       pecel: 8000,
       susuBungkus: 2000,
@@ -436,6 +438,10 @@
       const saatIni = Math.max(0, parseInt(input.value || '0', 10));
       input.value = Math.max(0, saatIni + delta);
       hitungTotal();
+    }
+
+    function memenuhiMinimalOrder(qtyPecel, qtySusuLiter) {
+      return qtyPecel >= MIN_PECEL || qtySusuLiter >= MIN_SUSU_LITER;
     }
 
     function susunPesanWhatsApp() {
@@ -487,23 +493,21 @@
       const metode = document.getElementById('metodeAmbil').value;
 
       const alamatWrap = document.getElementById('alamatWrap');
-      const peringatanAntar = document.getElementById('peringatanAntar');
+      const peringatanMinimal = document.getElementById('peringatanMinimal');
 
       if (metode === 'Antar Area Perum Gaperi') {
         alamatWrap.classList.remove('hidden');
-        const kurangPecel = qtyPecel < 5;
-        const kurangLiter = qtySusuLiter < 3;
-        if (kurangPecel || kurangLiter) {
-          peringatanAntar.classList.remove('hidden');
-          peringatanAntar.innerHTML =
-            '<strong>Info Syarat Antar Perum Gaperi:</strong> Minimal order <strong>5 bungkus Nasi Pecel Peyek</strong> dan <strong>3 liter Susu Kedelai</strong>. ' +
-            'Saat ini: ' + qtyPecel + ' Nasi Pecel &amp; ' + qtySusuLiter + ' Liter Susu Kedelai.';
-        } else {
-          peringatanAntar.classList.add('hidden');
-        }
       } else {
         alamatWrap.classList.add('hidden');
-        peringatanAntar.classList.add('hidden');
+      }
+
+      if (!memenuhiMinimalOrder(qtyPecel, qtySusuLiter)) {
+        peringatanMinimal.classList.remove('hidden');
+        peringatanMinimal.innerHTML =
+          '<strong>Ketentuan Minimal Order:</strong> Minimal <strong>5 Nasi Pecel</strong> atau <strong>3 liter Susu Kedelai</strong>. ' +
+          'Saat ini: ' + qtyPecel + ' Nasi Pecel &amp; ' + qtySusuLiter + ' Liter Susu Kedelai.';
+      } else {
+        peringatanMinimal.classList.add('hidden');
       }
 
       const subPecel = qtyPecel * HARGA.pecel;
@@ -543,9 +547,9 @@
         return false;
       }
 
-      if (pesanan.metode === 'Antar Area Perum Gaperi' && (pesanan.qtyPecel < 5 || pesanan.qtySusuLiter < 3)) {
+      if (!memenuhiMinimalOrder(pesanan.qtyPecel, pesanan.qtySusuLiter)) {
         const lanjut = confirm(
-          'Syarat antar area Perum Gaperi minimal 5 bungkus Nasi Pecel Peyek dan 3 liter Susu Kedelai. Tetap lanjutkan ke WhatsApp Abu Ibrohim?'
+          'Ketentuan minimal order adalah 5 Nasi Pecel atau 3 liter Susu Kedelai. Tetap lanjutkan ke WhatsApp Abu Ibrohim untuk konfirmasi?'
         );
         if (!lanjut) {
           if (event) event.preventDefault();
